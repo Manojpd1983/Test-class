@@ -1,0 +1,6 @@
+{
+  "name": "Lumina Artisan",
+  "description": "AI Candlecraft Studio for formulating bespoke candle recipes, calculating batch ratios, diagnosing pouring defects, and crafting luxury brand stories.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
